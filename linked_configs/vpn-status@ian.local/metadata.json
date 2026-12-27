@@ -1,0 +1,6 @@
+{
+  "uuid": "vpn-status@ian.local",
+  "name": "VPN Status",
+  "description": "Shows whether traffic is routed through a Tailscale exit node (see the `vpn` fish function).",
+  "shell-version": ["50"]
+}
